@@ -5,7 +5,7 @@
 
 Footer navigation
 
-[Youtube](https://youtube.com/BD1Studio)
+[Youtube](https://youtube.com/@BD1Studio)
 
 [Privacy](https://docs.github.com/site-policy/privacy-policies/github-privacy-statement)
 
